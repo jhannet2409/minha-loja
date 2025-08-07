@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Catálogo Ghishel Modas</title>
+  <style>
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes shimmer {
+      0% { background-position: -500px 0; }
+      100% { background-position: 500px 0; }
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #fff8fc;
+      margin: 0;
+      padding: 0;
+      color: #333;
+      animation: fadeIn 1.5s ease-in;
+    }
+
+    header {
+      text-align: center;
+      padding: 2rem 1rem;
+      background-color: #ffffff;
+      border-bottom: 1px solid #f0f0f0;
+      position: relative;
+      animation: fadeIn 2s ease-in;
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      margin: 0.5rem 0;
+      position: relative;
+      display: inline-block;
+      background: linear-gradient(90deg, #ff7eb3, #ff758c, #ff7eb3);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: shimmer 2s infinite linear;
+      background-size: 1000px 100%;
+    }
+
+    header .contato {
+      font-size: 1rem;
+      color: #555;
+    }
+
+    header .contato a {
+      text-decoration: none;
+      color: #d63384;
+      font-weight: bold;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 7px;
+      padding: 2rem;
+      animation: fadeIn 2s ease-in;
+    }
+
+    .item {
+      overflow: hidden;
+      border-radius: 12px;
+      box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+      position: relative;
+      transition: transform 0.4s ease;
+    }
+
+    .item::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -75%;
+      width: 50%;
+      height: 100%;
+      background: linear-gradient(120deg, rgba(255,255,255,0.2), rgba(255,255,255,0.6), rgba(255,255,255,0.2));
+      transform: skewX(-20deg);
+      animation: shine 2s infinite;
+    }
+
+    @keyframes shine {
+      0% { left: -75%; }
+      100% { left: 125%; }
+    }
+
+    .item:hover {
+      transform: scale(1.03);
+    }
+
+    .item img {
+      width: 70%;
+      height: auto;
+      border-radius: 10px;
+      display: block;
+      transition: transform 0.3s ease;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background-color: #fef1f6;
+      color: #d868b3;
+      font-size: 0.9rem;
+      animation: fadeIn 2s ease-in;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Catálogo Ghishel Modas</h1>
+    <p class="contato">
+      WhatsApp:
+      <a href="https://wa.me/5511961066191" target="_blank">
+        +55 11 96106-6191
+      </a>
+    </p>
+  </header>
+
+  <main class="gallery">
+    <!-- Substitua os caminhos abaixo pelas suas imagens -->
+    <div class="item"><img src="multiformas.jpeg" alt="Look 1"></div>
+    <div class="item"><img src="multiformascosta.jpeg" alt="Look 2"></div>
+    <P> <ul>CROP MULTI-FORMAS MAS DE 10 MANEIRAS DE AMARRAÇÃO</ul> ATACADO:20R$</P>
+
+    <div class="item"><img src="drapedofrente.jpeg" alt="Look 3"></div>
+    <div class="item"><img src="drapeadocosta.jpeg" alt="Look 4"></div>
+    <P> <ul>BLUSA DRAPEADO. FORO DUPLO</ul> ATACADO:27R$</P>
+
+    <div class="item"><img src="drapeadocostanuafrente.jpeg" alt="Look 5"></div>
+    <div class="item"><img src="drapeadocostanua.jpeg" alt="Look 6"></div>
+    <P> <ul>BLUSA DRAPEADO COSTA NUA. FORO DUPLO</ul> ATACADO:27R$</P>
+
+    <div class="item"><img src="bodycostafrente.jpeg" alt="Look 7"></div>
+    <div class="item"><img src="bodycostanua.jpeg" alt="Look 8"></div>
+    <P> <ul>BODY GOLA CARECA COM COSTA NUA</ul> ATACADO:20R$</P>
+
+    <div class="item"><img src="blusatomaraquecaia.jpeg" alt="Look 9"></div>
+    <P>BLUSA TOMARA QUE CAIA ATACADO:12;50R$</P>
+
+<div class="item"><img src="cigana.jpeg" alt="Look 10"></div>
+ <div class="item"><img src="ciganacosta.jpeg" alt="Look 11"></div>
+<P> <ul>BLUSA CIGANA</ul> ATACADO:20R$</P>
+
+    <div class="item"><img src="bodycoringa.jpeg" alt="Look 12"></div>
+     <div class="item"><img src="bodycoringa2.jpeg" alt="Look 13"></div>
+ <div class="item"><img src="bodycoringa3.jpeg" alt="Look 14"></div>
+    <P> <ul>BODY CORINGA, DUAS MANEIRAS DE POR. DISPONIVEL CM MANGA CURTA</ul> ATACADO:20R$</P>
+
+    <div class="item"><img src="vestidofrente.jpeg" alt="Look 15"></div>
+    <div class="item"><img src="vestido.jpeg" alt="Look 15"></div>
+    <P> <ul>VESTIDO JULIA</ul> ATACADO:40R$</P>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Ghishel Modas. Todos os direitos reservados.</p>
+  </footer>
+
+  <script>
+    console.log("Catálogo carregado com sucesso!");
+  </script>
+</body>
+</html>
